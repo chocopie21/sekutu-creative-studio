@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sekutu Creative Studio | Your Legacy, Your Rules - PT Nalusa Utama Bersama</title>
+  <meta name="description" content="Karya seni buku tahunan fisik & digital eksklusif untuk Gen Z. Sesi foto cinematic, video drone, e-book interaktif, dan voice note kapsul kenangan." />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts & Custom CSS -->
+  <link rel="stylesheet" href="styles.css" />
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased selection:bg-slate-200 selection:text-black min-h-screen">
+
+  <!-- REFINED FIXED NAVBAR -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 elegant-nav transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        
+        <!-- Brand Logo -->
+        <a href="#" class="flex items-center gap-3 group shrink-0">
+          <div class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center shadow-sm group-hover:bg-slate-800 transition-colors">
+            <span class="font-bold text-white text-lg font-serif">S</span>
+          </div>
+          <div class="flex flex-col">
+            <div class="flex items-center gap-1.5">
+              <span class="text-base font-bold tracking-tight font-serif text-slate-900">SEKUTU</span>
+              <span class="text-[9px] px-1.5 py-0.5 rounded-sm bg-slate-100 text-slate-600 font-mono font-medium border border-slate-200 uppercase">Studio</span>
+            </div>
+            <span class="text-[10px] text-slate-500 font-medium tracking-wide">PT Nalusa Utama Bersama</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <div class="hidden lg:flex items-center gap-2 text-xs font-medium text-slate-600">
+          <a href="#tentang" class="px-3 py-2 rounded-md hover:bg-slate-100 hover:text-slate-900 whitespace-nowrap transition-colors">Tentang Kami</a>
+          <a href="#masalah-solusi" class="px-3 py-2 rounded-md hover:bg-slate-100 hover:text-slate-900 whitespace-nowrap transition-colors">Wawasan</a>
+          <a href="#moodboard" class="px-3 py-2 rounded-md hover:bg-slate-100 hover:text-slate-900 whitespace-nowrap transition-colors">Moodboard</a>
+          <a href="#demo" class="px-3 py-2 rounded-md hover:bg-slate-100 hover:text-slate-900 whitespace-nowrap transition-colors">Fitur Digital</a>
+          <a href="#paket" class="px-3 py-2 rounded-md hover:bg-slate-100 hover:text-slate-900 whitespace-nowrap transition-colors">Harga</a>
+          <a href="#kalkulator" class="px-3 py-2 rounded-md bg-slate-100 text-slate-800 hover:bg-slate-200 whitespace-nowrap transition-colors flex items-center gap-1.5 font-semibold">
+            <i data-lucide="calculator" class="w-3.5 h-3.5"></i>
+            <span>Kalkulator</span>
+          </a>
+          <a href="#workflow" class="px-3 py-2 rounded-md hover:bg-slate-100 hover:text-slate-900 whitespace-nowrap transition-colors">Alur Kerja</a>
+        </div>
+
+        <!-- Action CTA Button -->
+        <div class="hidden sm:flex items-center shrink-0">
+          <a href="#kontak" class="py-2.5 px-5 rounded-lg btn-primary text-xs font-semibold tracking-wide flex items-center gap-2">
+            <span>Konsultasi Gratis</span>
+            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button id="mobileMenuBtn" class="lg:hidden text-slate-700 hover:text-slate-900 p-2 rounded-md bg-slate-100 border border-slate-200" aria-label="Toggle Navigation">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Dropdown -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-b border-slate-100 px-6 py-5 space-y-3 shadow-lg absolute w-full">
+      <a href="#tentang" class="block text-sm font-medium text-slate-600 hover:text-slate-900 py-1.5">Tentang Kami</a>
+      <a href="#masalah-solusi" class="block text-sm font-medium text-slate-600 hover:text-slate-900 py-1.5">Wawasan Era Baru</a>
+      <a href="#moodboard" class="block text-sm font-medium text-slate-600 hover:text-slate-900 py-1.5">Moodboard Konsep</a>
+      <a href="#demo" class="block text-sm font-medium text-slate-600 hover:text-slate-900 py-1.5">Fitur Digital</a>
+      <a href="#paket" class="block text-sm font-medium text-slate-600 hover:text-slate-900 py-1.5">Paket & Harga</a>
+      <a href="#kalkulator" class="block text-sm font-semibold text-slate-800 bg-slate-50 p-2 rounded-md flex items-center gap-2">
+        <i data-lucide="calculator" class="w-4 h-4"></i>
+        <span>Kalkulator Budget</span>
+      </a>
+      <a href="#workflow" class="block text-sm font-medium text-slate-600 hover:text-slate-900 py-1.5">Alur Kerja</a>
+      <div class="pt-4 mt-2 border-t border-slate-100">
+        <a href="#kontak" class="block w-full text-center py-3 rounded-lg btn-primary font-semibold text-sm">
+          Konsultasi via WhatsApp
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="relative pt-32 pb-20 sm:pt-40 sm:pb-28 overflow-hidden bg-white border-b border-slate-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+      
+      <!-- Top Pill Badge -->
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-50 border border-slate-200 text-slate-600 text-[10px] font-semibold uppercase tracking-widest mb-8">
+        <i data-lucide="award" class="w-3.5 h-3.5"></i>
+        <span>Pitch Deck Resmi • PT Nalusa Utama Bersama</span>
+      </div>
+
+      <!-- Main Headline -->
+      <h1 class="text-4xl sm:text-6xl lg:text-7xl font-bold font-serif tracking-tight leading-[1.1] mb-6 text-slate-900">
+        <span class="block">Your Legacy,</span>
+        <span class="block text-slate-500 italic">Your Rules.</span>
+      </h1>
+
+      <!-- Subtitle -->
+      <p class="max-w-2xl mx-auto text-sm sm:text-base text-slate-600 font-normal leading-relaxed mb-10">
+        Lebih dari sekadar buku cetak. <strong class="text-slate-900 font-semibold">Sekutu Creative Studio</strong> mendefinisikan ulang Yearbook sekolah menjadi mahakarya seni fisik & digital elegan yang merepresentasikan karakter generasi Anda.
+      </p>
+
+      <!-- Action Buttons Row -->
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 mb-16">
+        <a href="#paket" class="w-full sm:w-auto px-6 py-3.5 rounded-lg btn-primary text-sm font-semibold flex items-center justify-center gap-2">
+          <span>Lihat Penawaran</span>
+          <i data-lucide="arrow-down" class="w-4 h-4"></i>
+        </a>
+        <a href="#kalkulator" class="w-full sm:w-auto px-6 py-3.5 rounded-lg btn-secondary text-sm font-semibold flex items-center justify-center gap-2">
+          <i data-lucide="calculator" class="w-4 h-4"></i>
+          <span>Hitung Estimasi Biaya</span>
+        </a>
+      </div>
+
+      <!-- 3 Main Pillars -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto text-left">
+        <div class="elegant-card p-6 rounded-2xl relative overflow-hidden">
+          <div class="w-10 h-10 rounded-lg bg-slate-50 border border-slate-100 text-slate-800 flex items-center justify-center mb-4">
+            <i data-lucide="palette" class="w-5 h-5"></i>
+          </div>
+          <h2 class="text-base font-bold font-serif text-slate-900 mb-2">Konsep Visual Premium</h2>
+          <p class="text-xs text-slate-500 leading-relaxed">Tema visual custom yang dirancang unik untuk tiap angkatan. Bebas dari template kaku dan membosankan.</p>
+        </div>
+
+        <div class="elegant-card p-6 rounded-2xl relative overflow-hidden">
+          <div class="w-10 h-10 rounded-lg bg-slate-50 border border-slate-100 text-slate-800 flex items-center justify-center mb-4">
+            <i data-lucide="video" class="w-5 h-5"></i>
+          </div>
+          <h2 class="text-base font-bold font-serif text-slate-900 mb-2">Cinematic & Drone 4K</h2>
+          <p class="text-xs text-slate-500 leading-relaxed">Pengambilan gambar standar sinema, color grading profesional, dan dokumentasi udara untuk memori tak terlupakan.</p>
+        </div>
+
+        <div class="elegant-card p-6 rounded-2xl relative overflow-hidden">
+          <div class="w-10 h-10 rounded-lg bg-slate-50 border border-slate-100 text-slate-800 flex items-center justify-center mb-4">
+            <i data-lucide="smartphone" class="w-5 h-5"></i>
+          </div>
+          <h2 class="text-base font-bold font-serif text-slate-900 mb-2">Ekosistem Digital</h2>
+          <p class="text-xs text-slate-500 leading-relaxed">Dilengkapi E-Book interaktif responsif, QR Code integrasi, dan fitur kapsul waktu Voice Note angkatan.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SIAPA KAMI & STRUKTUR ORGANISASI -->
+  <section id="tentang" class="py-20 relative z-10 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-5 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-white border border-slate-200 text-slate-600 text-[10px] font-bold uppercase tracking-wider">
+            <span>Profil Perusahaan</span>
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-bold font-serif text-slate-900 leading-tight">
+            Identitas & <br/>
+            <span class="italic text-slate-500">Legalitas Resmi</span>
+          </h2>
+          <p class="text-slate-600 leading-relaxed text-sm">
+            <strong class="text-slate-900 font-semibold">Sekutu Creative Studio</strong> beroperasi penuh di bawah naungan badan hukum <strong class="text-slate-900 font-semibold">PT Nalusa Utama Bersama</strong>.
+          </p>
+          <p class="text-slate-500 leading-relaxed text-sm">
+            Kolaborasi antara seniman visual, fotografer profesional, dan developer teknologi yang memastikan setiap proyek memiliki garansi hukum, keamanan transaksi, dan kualitas premium tanpa kompromi.
+          </p>
+
+          <div class="grid grid-cols-3 gap-4 pt-4 border-t border-slate-200">
+            <div>
+              <span class="text-2xl font-bold font-serif text-slate-900 block">100%</span>
+              <span class="text-[10px] text-slate-500 uppercase tracking-wide">Legalitas PT</span>
+            </div>
+            <div>
+              <span class="text-2xl font-bold font-serif text-slate-900 block">4K</span>
+              <span class="text-[10px] text-slate-500 uppercase tracking-wide">Resolusi Drone</span>
+            </div>
+            <div>
+              <span class="text-2xl font-bold font-serif text-slate-900 block">∞</span>
+              <span class="text-[10px] text-slate-500 uppercase tracking-wide">Revisi Minor</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Corporate Structure Diagram -->
+        <div class="lg:col-span-7">
+          <div class="elegant-card p-6 sm:p-8 rounded-2xl">
+            <div class="flex items-center justify-between pb-5 mb-6 border-b border-slate-100">
+              <div>
+                <h3 class="text-sm font-bold font-serif text-slate-900 uppercase tracking-wider">PT Nalusa Utama Bersama</h3>
+                <p class="text-[11px] text-slate-500 mt-0.5">Struktur Organisasi & Divisi Bisnis</p>
+              </div>
+              <span class="px-2 py-1 rounded bg-slate-100 text-slate-600 text-[10px] font-semibold border border-slate-200 flex items-center gap-1">
+                <i data-lucide="shield-check" class="w-3 h-3"></i> Verified
+              </span>
+            </div>
+
+            <!-- Org Tree Clean Design -->
+            <div class="space-y-4 text-center pb-2">
+              <div class="inline-block p-3 rounded-lg bg-white border border-slate-200 w-full max-w-xs shadow-sm">
+                <span class="text-[9px] font-bold text-slate-400 uppercase tracking-widest block mb-1">Komisaris Utama</span>
+                <span class="text-sm font-bold text-slate-900 font-serif">Cecep Hidayat, S.T.</span>
+              </div>
+
+              <div class="w-px h-6 bg-slate-300 mx-auto"></div>
+
+              <div class="inline-block p-3 rounded-lg bg-white border border-slate-200 w-full max-w-xs shadow-sm">
+                <span class="text-[9px] font-bold text-slate-400 uppercase tracking-widest block mb-1">Direktur</span>
+                <span class="text-sm font-bold text-slate-900 font-serif">Luthfi Ilham Hidayat</span>
+              </div>
+
+              <div class="w-px h-6 bg-slate-300 mx-auto"></div>
+              <div class="w-full max-w-[85%] mx-auto h-px bg-slate-300"></div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-3">
+                <div class="p-3 rounded-lg bg-white border border-slate-200">
+                  <span class="text-[9px] text-slate-400 uppercase tracking-wider block mb-0.5">Divisi</span>
+                  <span class="text-xs font-semibold text-slate-700">Manufaktur</span>
+                </div>
+                <div class="p-3 rounded-lg bg-white border border-slate-200">
+                  <span class="text-[9px] text-slate-400 uppercase tracking-wider block mb-0.5">Divisi</span>
+                  <span class="text-xs font-semibold text-slate-700">Chemical</span>
+                </div>
+                <div class="p-3 rounded-lg bg-slate-900 border border-slate-800 text-white shadow-md relative overflow-hidden">
+                  <div class="absolute top-0 right-0 w-8 h-8 bg-white/10 rounded-bl-full"></div>
+                  <span class="text-[9px] text-slate-300 uppercase tracking-wider block mb-1">Divisi Utama</span>
+                  <span class="text-sm font-bold font-serif block">Creative Studio</span>
+                  <div class="mt-2 pt-2 border-t border-white/20">
+                    <span class="text-[10px] font-medium text-slate-300">Sekutu Media</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="mt-6 pt-4 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between text-[11px] text-slate-500 gap-2">
+              <span class="flex items-center gap-1.5"><i data-lucide="file-text" class="w-3 h-3"></i> Kontrak SPK Resmi & Aman</span>
+              <span class="font-mono bg-slate-100 px-2 py-0.5 rounded">NPWP & Rekening PT</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PERGESERAN ERA: WAWASAN & ANALISIS PASAR -->
+  <section id="masalah-solusi" class="py-20 relative z-10 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <h2 class="text-3xl sm:text-4xl font-bold font-serif text-slate-900 mb-4">
+          Mengapa Pendekatan Tradisional Mulai Ditinggalkan?
+        </h2>
+        <p class="text-slate-600 text-sm">
+          Menjawab 4 tantangan utama dalam industri dokumentasi sekolah modern dengan solusi adaptif dari Sekutu.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Point 1 -->
+        <div class="elegant-card p-6 rounded-2xl flex flex-col h-full">
+          <div class="mb-4">
+            <span class="text-2xl font-bold font-serif text-slate-300 block mb-3">01.</span>
+            <h3 class="text-sm font-bold font-serif text-slate-900 mb-2">Lonjakan Biaya Cetak</h3>
+            <p class="text-xs text-slate-500 leading-relaxed mb-4">Inflasi harga kertas dan tinta impor membuat buku fisik konvensional semakin mahal dan memberatkan siswa.</p>
+          </div>
+          <div class="mt-auto pt-4 border-t border-slate-100">
+            <span class="text-[10px] font-bold text-slate-900 uppercase tracking-wide block mb-1">Solusi Sekutu</span>
+            <span class="text-xs text-slate-600">Paket Digital-First yang menghemat anggaran hingga 40%.</span>
+          </div>
+        </div>
+
+        <!-- Point 2 -->
+        <div class="elegant-card p-6 rounded-2xl flex flex-col h-full">
+          <div class="mb-4">
+            <span class="text-2xl font-bold font-serif text-slate-300 block mb-3">02.</span>
+            <h3 class="text-sm font-bold font-serif text-slate-900 mb-2">Perilaku Digital Native</h3>
+            <p class="text-xs text-slate-500 leading-relaxed mb-4">Generasi Z membutuhkan memori yang mudah dibagikan, fleksibel, dan terintegrasi dengan ekosistem media sosial mereka.</p>
+          </div>
+          <div class="mt-auto pt-4 border-t border-slate-100">
+            <span class="text-[10px] font-bold text-slate-900 uppercase tracking-wide block mb-1">Solusi Sekutu</span>
+            <span class="text-xs text-slate-600">Video reels cinematic & aset digital siap tayang.</span>
+          </div>
+        </div>
+
+        <!-- Point 3 -->
+        <div class="elegant-card p-6 rounded-2xl flex flex-col h-full">
+          <div class="mb-4">
+            <span class="text-2xl font-bold font-serif text-slate-300 block mb-3">03.</span>
+            <h3 class="text-sm font-bold font-serif text-slate-900 mb-2">Keterbatasan Fisik</h3>
+            <p class="text-xs text-slate-500 leading-relaxed mb-4">Buku cetak tidak bisa menyimpan memori gerak dan suara, serta tidak memiliki ruang untuk revisi setelah naik cetak.</p>
+          </div>
+          <div class="mt-auto pt-4 border-t border-slate-100">
+            <span class="text-[10px] font-bold text-slate-900 uppercase tracking-wide block mb-1">Solusi Sekutu</span>
+            <span class="text-xs text-slate-600">E-Book dinamis dan kapsul suara audio terintegrasi.</span>
+          </div>
+        </div>
+
+        <!-- Point 4 -->
+        <div class="elegant-card p-6 rounded-2xl flex flex-col h-full">
+          <div class="mb-4">
+            <span class="text-2xl font-bold font-serif text-slate-300 block mb-3">04.</span>
+            <h3 class="text-sm font-bold font-serif text-slate-900 mb-2">Risiko Legalitas</h3>
+            <p class="text-xs text-slate-500 leading-relaxed mb-4">Regulasi ketat sekolah dan risiko vendor tidak resmi seringkali membebani panitia yang masih di bawah umur.</p>
+          </div>
+          <div class="mt-auto pt-4 border-t border-slate-100">
+            <span class="text-[10px] font-bold text-slate-900 uppercase tracking-wide block mb-1">Solusi Sekutu</span>
+            <span class="text-xs text-slate-600">SPK aman dengan bendera PT Nalusa Utama Bersama.</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MOODBOARD & PORTFOLIO KONSEP -->
+  <section id="moodboard" class="py-20 relative z-10 bg-slate-50 border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-6">
+        <div class="max-w-2xl">
+          <h2 class="text-3xl sm:text-4xl font-bold font-serif text-slate-900 mb-3">
+            Eksplorasi Moodboard Visual
+          </h2>
+          <p class="text-slate-600 text-sm">
+            Kurasi 9 arah seni unik dari tim creative director kami. Temukan gaya yang paling merepresentasikan jiwa angkatan Anda.
+          </p>
+        </div>
+
+        <!-- Filter tabs -->
+        <div class="flex flex-wrap gap-2 p-1.5 rounded-xl bg-white border border-slate-200 shadow-sm shrink-0">
+          <button class="tab-btn active px-4 py-2 rounded-lg text-xs font-semibold transition-all" data-category="all">Semua Konsep</button>
+          <button class="tab-btn px-4 py-2 rounded-lg text-xs font-semibold transition-all" data-category="pop">Pop Art</button>
+          <button class="tab-btn px-4 py-2 rounded-lg text-xs font-semibold transition-all" data-category="cinematic">Cinematic</button>
+          <button class="tab-btn px-4 py-2 rounded-lg text-xs font-semibold transition-all" data-category="editorial">Editorial</button>
+        </div>
+      </div>
+
+      <!-- Moodboard Cards Grid (Rendered via JS) -->
+      <div id="moodboardGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Rendered by script.js -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- DEMO INTERAKTIF FITUR DIGITAL -->
+  <section id="demo" class="py-20 relative z-10 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <h2 class="text-3xl sm:text-4xl font-bold font-serif text-slate-900 mb-4">
+          Ekosistem Digital Premium
+        </h2>
+        <p class="text-slate-600 text-sm">
+          Akses memori lintas platform dengan integrasi Seamless E-Book dan Audio Capsule. Tanpa perlu install aplikasi.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        
+        <!-- Left: Interactive Flipbook Simulator -->
+        <div class="lg:col-span-7 elegant-card p-6 sm:p-8 rounded-3xl flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-slate-100 text-slate-700 flex items-center justify-center border border-slate-200">
+                  <i data-lucide="book-open" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <h3 class="text-sm font-bold font-serif text-slate-900">Simulasi E-Book Interaktif</h3>
+                  <p class="text-[11px] text-slate-500">Preview pengalaman baca digital</p>
+                </div>
+              </div>
+              <span id="flipPageIndicator" class="text-[10px] font-bold uppercase tracking-wider text-slate-500 bg-slate-100 px-3 py-1.5 rounded-full">1 / 4</span>
+            </div>
+
+            <!-- Page Viewer Box -->
+            <div class="h-64 sm:h-72 w-full mb-6">
+              <div id="flipPageContent" class="w-full h-full rounded-2xl bg-slate-50 border border-slate-200">
+                <!-- Injected by script.js -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Flip Controls -->
+          <div class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-slate-100">
+            <button id="flipPrevBtn" class="px-5 py-2.5 rounded-lg btn-secondary text-xs font-semibold flex items-center gap-2">
+              <i data-lucide="chevron-left" class="w-3.5 h-3.5"></i>
+              <span>Prev</span>
+            </button>
+            <div class="hidden sm:flex items-center gap-2 text-[11px] font-medium text-slate-500">
+              <i data-lucide="monitor-smartphone" class="w-3.5 h-3.5"></i>
+              <span>Responsive Web App</span>
+            </div>
+            <button id="flipNextBtn" class="px-5 py-2.5 rounded-lg btn-primary text-xs font-semibold flex items-center gap-2">
+              <span>Next</span>
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right: Voice Note Audio Capsule Demo -->
+        <div class="lg:col-span-5 elegant-card p-6 sm:p-8 rounded-3xl flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-3 mb-5">
+              <div class="w-10 h-10 rounded-full bg-slate-900 text-white flex items-center justify-center shadow-md">
+                <i data-lucide="mic" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <h3 class="text-sm font-bold font-serif text-slate-900">Audio Time Capsule</h3>
+                <p class="text-[11px] text-slate-500">Voice Note Harapan Angkatan</p>
+              </div>
+            </div>
+
+            <p class="text-xs text-slate-600 mb-6 leading-relaxed">
+              Dengarkan kembali pesan suara haru, canda tawa, dan janji sukses sahabat di masa depan yang tersemat abadi via QR code di halaman profil mereka.
+            </p>
+
+            <!-- Audio Wave Visualizer Box -->
+            <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 mb-6 flex flex-col items-center justify-center shadow-inner">
+              <div id="audioVisualizer" class="flex items-center justify-center gap-1.5 h-12 mb-4">
+                <span class="audio-bar"></span>
+                <span class="audio-bar"></span>
+                <span class="audio-bar"></span>
+                <span class="audio-bar"></span>
+                <span class="audio-bar"></span>
+                <span class="audio-bar"></span>
+              </div>
+              <p id="audioStatusText" class="text-[10px] text-slate-500 font-medium uppercase tracking-wide">Ready to play</p>
+            </div>
+          </div>
+
+          <div>
+            <button id="playVoiceDemoBtn" class="w-full py-3.5 px-4 rounded-xl btn-primary font-semibold text-sm flex items-center justify-center gap-2 shadow-md">
+              <i data-lucide="play" class="w-4 h-4"></i>
+              <span>Mainkan Demo Audio</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- THE PACKAGES -->
+  <section id="paket" class="py-20 relative z-10 bg-slate-50 border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <h2 class="text-3xl sm:text-4xl font-bold font-serif text-slate-900 mb-4">
+          Pilihan Investasi Memori
+        </h2>
+        <p class="text-slate-600 text-sm">
+          Harga transparan tanpa biaya tersembunyi. Silakan sesuaikan dengan visi dan kemampuan finansial angkatan Anda.
+        </p>
+      </div>
+
+      <!-- Pricing Cards -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-5xl mx-auto mb-16">
+        
+        <!-- PAKET PERINTIS -->
+        <div class="elegant-card p-8 rounded-3xl flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-center mb-4">
+              <h3 class="text-2xl font-bold font-serif text-slate-900">Perintis</h3>
+              <span class="px-3 py-1 rounded-full bg-slate-100 text-slate-600 text-[10px] font-bold uppercase tracking-wider border border-slate-200">Digital First</span>
+            </div>
+            
+            <p class="text-sm text-slate-500 mb-6 leading-relaxed">
+              Solusi hemat cerdas bagi angkatan dinamis. Fokus pada aset foto/video berkualitas tinggi dan E-Book digital.
+            </p>
+
+            <div class="mb-8">
+              <div class="flex items-baseline gap-1">
+                <span class="text-4xl font-bold font-serif text-slate-900">220k</span>
+                <span class="text-slate-500 text-sm font-medium">/ pax</span>
+              </div>
+              <span class="text-[11px] text-slate-400 font-medium">Estimasi dasar, negotiable</span>
+            </div>
+
+            <div class="space-y-4 mb-8">
+              <div class="flex gap-3 text-sm text-slate-700">
+                <i data-lucide="check" class="w-5 h-5 text-slate-900 shrink-0"></i>
+                <span>Sesi Foto Angkatan (Custom Moodboard)</span>
+              </div>
+              <div class="flex gap-3 text-sm text-slate-700">
+                <i data-lucide="check" class="w-5 h-5 text-slate-900 shrink-0"></i>
+                <span>Video Cinematic + Drone Udara</span>
+              </div>
+              <div class="flex gap-3 text-sm text-slate-700">
+                <i data-lucide="check" class="w-5 h-5 text-slate-900 shrink-0"></i>
+                <span>E-Book Interaktif Resolusi Tinggi</span>
+              </div>
+              <div class="flex gap-3 text-sm font-semibold text-slate-900">
+                <i data-lucide="gift" class="w-5 h-5 shrink-0"></i>
+                <span>Bonus: Photobooth Perpisahan</span>
+              </div>
+            </div>
+          </div>
+          <a href="#kontak" class="w-full py-3.5 rounded-xl btn-secondary text-center text-sm font-semibold block">
+            Pilih Perintis
+          </a>
+        </div>
+
+        <!-- PAKET PEWARIS -->
+        <div class="p-8 rounded-3xl flex flex-col justify-between bg-slate-900 text-white shadow-xl relative overflow-hidden">
+          <div class="absolute top-6 right-6">
+            <span class="px-3 py-1 rounded-full bg-white/10 text-white text-[10px] font-bold uppercase tracking-widest backdrop-blur-sm border border-white/20">The Legacy</span>
+          </div>
+
+          <div>
+            <div class="mb-4">
+              <h3 class="text-2xl font-bold font-serif text-white">Pewaris</h3>
+            </div>
+            
+            <p class="text-sm text-slate-300 mb-6 leading-relaxed">
+              Mahakarya paripurna. Gabungan eksklusivitas cetak fisik premium dengan seluruh kecanggihan ekosistem digital kami.
+            </p>
+
+            <div class="mb-8">
+              <div class="flex items-baseline gap-1">
+                <span class="text-4xl font-bold font-serif text-white">350k</span>
+                <span class="text-slate-400 text-sm font-medium">/ pax</span>
+              </div>
+              <span class="text-[11px] text-slate-400 font-medium">Estimasi dasar, negotiable</span>
+            </div>
+
+            <div class="space-y-4 mb-8">
+              <div class="flex gap-3 text-sm text-slate-200">
+                <i data-lucide="check" class="w-5 h-5 text-white shrink-0"></i>
+                <span class="font-semibold text-white">Buku Cetak Premium (Hardcover) Tiap Siswa</span>
+              </div>
+              <div class="flex gap-3 text-sm text-slate-200">
+                <i data-lucide="check" class="w-5 h-5 text-white shrink-0"></i>
+                <span>Integrasi QR Code di Halaman Profil</span>
+              </div>
+              <div class="flex gap-3 text-sm text-slate-200">
+                <i data-lucide="mic" class="w-5 h-5 text-white shrink-0"></i>
+                <span class="font-semibold text-white">Voice Note Audio Time Capsule</span>
+              </div>
+              <div class="flex gap-3 text-sm text-slate-200">
+                <i data-lucide="check" class="w-5 h-5 text-white shrink-0"></i>
+                <span>Semua Fitur Paket Perintis (Foto & Video)</span>
+              </div>
+              <div class="flex gap-3 text-sm font-semibold text-white">
+                <i data-lucide="gift" class="w-5 h-5 shrink-0"></i>
+                <span>Bonus: Photobooth Perpisahan</span>
+              </div>
+            </div>
+          </div>
+          <a href="#kontak" class="w-full py-3.5 rounded-xl bg-white text-slate-900 hover:bg-slate-100 transition-colors text-center text-sm font-bold block shadow-md">
+            Pilih Pewaris
+          </a>
+        </div>
+
+      </div>
+
+      <!-- COMPARISON TABLE -->
+      <div class="max-w-4xl mx-auto elegant-card rounded-2xl overflow-hidden">
+        <div class="p-6 border-b border-slate-100 bg-white">
+          <h3 class="text-lg font-bold font-serif text-slate-900 text-center">Komparasi Spesifikasi</h3>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse text-sm">
+            <thead>
+              <tr class="bg-slate-50 border-b border-slate-200">
+                <th class="p-4 font-semibold text-slate-700 text-xs uppercase tracking-wider">Fitur Utama</th>
+                <th class="p-4 font-semibold text-slate-700 text-xs uppercase tracking-wider text-center border-l border-slate-200 w-1/4">Perintis</th>
+                <th class="p-4 font-bold text-slate-900 text-xs uppercase tracking-wider text-center border-l border-slate-200 w-1/4 bg-slate-100">Pewaris</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100">
+              <tr class="bg-white hover:bg-slate-50 transition-colors">
+                <td class="p-4 text-slate-600 font-medium">Buku Cetak Fisik</td>
+                <td class="p-4 text-center text-slate-400">-</td>
+                <td class="p-4 text-center text-slate-900 font-semibold border-l border-slate-100 bg-slate-50/50">Hardcover</td>
+              </tr>
+              <tr class="bg-white hover:bg-slate-50 transition-colors">
+                <td class="p-4 text-slate-600 font-medium">Dokumentasi Visual</td>
+                <td class="p-4 text-center text-slate-900">Foto & Video 4K</td>
+                <td class="p-4 text-center text-slate-900 border-l border-slate-100 bg-slate-50/50">Foto & Video 4K</td>
+              </tr>
+              <tr class="bg-white hover:bg-slate-50 transition-colors">
+                <td class="p-4 text-slate-600 font-medium">Aset Digital</td>
+                <td class="p-4 text-center text-slate-900">E-Book Web</td>
+                <td class="p-4 text-center text-slate-900 border-l border-slate-100 bg-slate-50/50">E-Book via QR</td>
+              </tr>
+              <tr class="bg-white hover:bg-slate-50 transition-colors">
+                <td class="p-4 text-slate-600 font-medium">Audio Kapsul Waktu</td>
+                <td class="p-4 text-center text-slate-400">-</td>
+                <td class="p-4 text-center text-slate-900 font-semibold border-l border-slate-100 bg-slate-50/50">Termasuk</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- KALKULATOR BUDGET -->
+  <section id="kalkulator" class="py-20 relative z-10 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold font-serif text-slate-900 mb-3">Kalkulator Transparansi</h2>
+        <p class="text-slate-600 text-sm">Simulasikan kebutuhan angkatan Anda untuk mendapatkan estimasi awal instan.</p>
+      </div>
+
+      <div class="elegant-card p-6 sm:p-10 rounded-3xl shadow-sm border border-slate-200">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+          
+          <!-- Controls -->
+          <div class="space-y-8">
+            <div>
+              <label class="flex justify-between items-center mb-4">
+                <span class="text-sm font-bold text-slate-800">Jumlah Siswa / Peserta</span>
+                <span id="studentCountDisplay" class="px-3 py-1 bg-slate-100 rounded-md font-mono font-bold text-slate-900 text-sm border border-slate-200">100 Siswa</span>
+              </label>
+              <input type="range" id="studentSlider" min="30" max="500" value="100" class="w-full">
+              <div class="flex justify-between mt-2 text-[10px] text-slate-400 font-medium">
+                <span>30 Siswa</span>
+                <span>500 Siswa</span>
+              </div>
+            </div>
+
+            <div>
+              <span class="text-sm font-bold text-slate-800 block mb-4">Pilih Dasar Paket</span>
+              <div class="grid grid-cols-2 gap-3">
+                <label class="cursor-pointer">
+                  <input type="radio" name="pkgOption" id="pkgPerintis" value="perintis" class="peer sr-only">
+                  <div class="p-3 rounded-xl border border-slate-200 bg-white text-center peer-checked:border-slate-900 peer-checked:bg-slate-900 peer-checked:text-white transition-all">
+                    <span class="text-xs font-bold block">Perintis</span>
+                    <span class="text-[10px] opacity-80">Digital First</span>
+                  </div>
+                </label>
+                <label class="cursor-pointer">
+                  <input type="radio" name="pkgOption" id="pkgPewaris" value="pewaris" checked class="peer sr-only">
+                  <div class="p-3 rounded-xl border border-slate-200 bg-white text-center peer-checked:border-slate-900 peer-checked:bg-slate-900 peer-checked:text-white transition-all shadow-sm">
+                    <span class="text-xs font-bold block">Pewaris</span>
+                    <span class="text-[10px] opacity-80">Hardbook Fisik</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <div>
+              <span class="text-sm font-bold text-slate-800 block mb-3">Add-ons Tambahan (Opsional)</span>
+              <label class="flex items-center gap-3 p-3 rounded-xl border border-slate-100 bg-slate-50 cursor-pointer hover:bg-slate-100 transition-colors">
+                <input type="checkbox" id="addonPhotoBoothExtra" class="w-4 h-4 rounded border-slate-300 text-slate-900 focus:ring-slate-900">
+                <div class="flex-1">
+                  <span class="text-xs font-semibold text-slate-800 block">Photobooth (Durasi 1 Hari)</span>
+                  <span class="text-[10px] text-slate-500 block">Free 50 strip foto (+ Rp 6Jt)</span>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <!-- Result Panel -->
+          <div class="bg-slate-900 rounded-2xl p-6 sm:p-8 flex flex-col justify-between text-white shadow-xl relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-32 h-32 bg-white/5 rounded-bl-full pointer-events-none"></div>
+            
+            <div class="relative z-10">
+              <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest block mb-2">Ringkasan Estimasi</span>
+              <div id="calcPackageName" class="text-sm font-bold font-serif mb-8 text-white border-b border-white/20 pb-3">Paket Pewaris (Ultimate Legacy)</div>
+
+              <div class="mb-6">
+                <span class="text-[11px] text-slate-400 block mb-1">Estimasi Per Siswa</span>
+                <div id="calcPerStudent" class="text-3xl font-bold font-serif">Rp 350.000</div>
+              </div>
+
+              <div>
+                <span class="text-[11px] text-slate-400 block mb-1">Total Nilai Proyek (Estimasi)</span>
+                <div id="calcTotalPrice" class="text-xl font-bold">Rp 35.000.000</div>
+              </div>
+            </div>
+
+            <div class="mt-8 pt-5 border-t border-white/10 relative z-10">
+              <button onclick="window.sendCalculatorQuoteToWA()" class="w-full py-3.5 rounded-xl bg-white text-slate-900 hover:bg-slate-100 font-bold text-sm transition-colors shadow-md flex items-center justify-center gap-2">
+                <i data-lucide="send" class="w-4 h-4"></i>
+                <span>Ajukan Penawaran Resmi</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKFLOW & FAQ -->
+  <section id="workflow" class="py-20 relative z-10 bg-slate-50 border-t border-slate-200">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold font-serif text-slate-900 mb-3">Alur Kerja & FAQ</h2>
+        <p class="text-slate-600 text-sm">Proses yang terstruktur dan pertanyaan yang sering diajukan.</p>
+      </div>
+
+      <!-- Workflow Timeline -->
+      <div class="elegant-card p-6 sm:p-8 rounded-2xl mb-12">
+        <h3 class="text-lg font-bold font-serif text-slate-900 mb-6 border-b border-slate-100 pb-4">Tahapan Eksekusi Sekutu</h3>
+        <div class="space-y-6 relative before:absolute before:inset-0 before:ml-4 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-slate-200">
+          
+          <!-- Item 1 -->
+          <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+            <div class="flex items-center justify-center w-8 h-8 rounded-full border-4 border-white bg-slate-900 text-white shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 shadow-sm relative z-10">
+              <span class="text-[10px] font-bold">1</span>
+            </div>
+            <div class="w-[calc(100%-2.5rem)] md:w-[calc(50%-2.5rem)] p-4 rounded-xl bg-white border border-slate-100 shadow-sm ml-4 md:ml-0 md:group-even:text-right">
+              <h4 class="font-bold text-sm text-slate-900 mb-1">Konsultasi & Konsep</h4>
+              <p class="text-xs text-slate-500">Pemilihan moodboard, survey lokasi, dan kesepakatan timeline kerja.</p>
+            </div>
+          </div>
+          
+          <!-- Item 2 -->
+          <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+            <div class="flex items-center justify-center w-8 h-8 rounded-full border-4 border-white bg-slate-900 text-white shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 shadow-sm relative z-10">
+              <span class="text-[10px] font-bold">2</span>
+            </div>
+            <div class="w-[calc(100%-2.5rem)] md:w-[calc(50%-2.5rem)] p-4 rounded-xl bg-white border border-slate-100 shadow-sm ml-4 md:ml-0 md:group-even:text-right">
+              <h4 class="font-bold text-sm text-slate-900 mb-1">SPK & DP Resmi</h4>
+              <p class="text-xs text-slate-500">Penandatanganan kontrak legal PT & pembayaran uang muka termin 1.</p>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+            <div class="flex items-center justify-center w-8 h-8 rounded-full border-4 border-white bg-slate-300 text-slate-600 shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 shadow-sm relative z-10">
+              <span class="text-[10px] font-bold">3</span>
+            </div>
+            <div class="w-[calc(100%-2.5rem)] md:w-[calc(50%-2.5rem)] p-4 rounded-xl bg-white border border-slate-100 shadow-sm ml-4 md:ml-0 md:group-even:text-right">
+              <h4 class="font-bold text-sm text-slate-700 mb-1">Eksekusi Produksi</h4>
+              <p class="text-xs text-slate-500">Sesi foto, pengambilan video drone, pengumpulan data & rekaman suara.</p>
+            </div>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+            <div class="flex items-center justify-center w-8 h-8 rounded-full border-4 border-white bg-slate-300 text-slate-600 shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 shadow-sm relative z-10">
+              <span class="text-[10px] font-bold">4</span>
+            </div>
+            <div class="w-[calc(100%-2.5rem)] md:w-[calc(50%-2.5rem)] p-4 rounded-xl bg-white border border-slate-100 shadow-sm ml-4 md:ml-0 md:group-even:text-right">
+              <h4 class="font-bold text-sm text-slate-700 mb-1">Layouting & Distribusi</h4>
+              <p class="text-xs text-slate-500">Desain akhir, approval, cetak massal, peluncuran E-Book & penyerahan fisik.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- FAQ Accordion -->
+      <div class="space-y-3">
+        
+        <div class="faq-item elegant-card rounded-xl overflow-hidden">
+          <button class="faq-trigger w-full px-5 py-4 flex items-center justify-between bg-white text-left focus:outline-none hover:bg-slate-50 transition-colors">
+            <span class="font-bold text-sm text-slate-900">Apakah harga paket masih bisa dinegosiasikan?</span>
+            <i data-lucide="chevron-down" class="faq-icon w-4 h-4 text-slate-500 transition-transform duration-300"></i>
+          </button>
+          <div class="faq-content hidden px-5 pb-5 pt-1 text-sm text-slate-600 bg-white">
+            Tentu. Estimasi harga pada Kalkulator adalah baseline. Nilai akhir sangat bergantung pada jumlah siswa (volume discount), tingkat kesulitan lokasi foto, dan kesepakatan spesifikasi akhir saat pertemuan langsung.
+          </div>
+        </div>
+
+        <div class="faq-item elegant-card rounded-xl overflow-hidden">
+          <button class="faq-trigger w-full px-5 py-4 flex items-center justify-between bg-white text-left focus:outline-none hover:bg-slate-50 transition-colors">
+            <span class="font-bold text-sm text-slate-900">Bagaimana legalitas kontrak kerja sama dengan sekolah?</span>
+            <i data-lucide="chevron-down" class="faq-icon w-4 h-4 text-slate-500 transition-transform duration-300"></i>
+          </button>
+          <div class="faq-content hidden px-5 pb-5 pt-1 text-sm text-slate-600 bg-white">
+            Kami berbadan hukum resmi PT Nalusa Utama Bersama. Semua Surat Perintah Kerja (SPK), nota, dan transaksi rekening atas nama Perusahaan yang sah dan memiliki NPWP, memastikan keamanan penuh bagi panitia siswa dan izin sekolah.
+          </div>
+        </div>
+
+        <div class="faq-item elegant-card rounded-xl overflow-hidden">
+          <button class="faq-trigger w-full px-5 py-4 flex items-center justify-between bg-white text-left focus:outline-none hover:bg-slate-50 transition-colors">
+            <span class="font-bold text-sm text-slate-900">Apakah E-Book dan QR Code memiliki batas waktu akses?</span>
+            <i data-lucide="chevron-down" class="faq-icon w-4 h-4 text-slate-500 transition-transform duration-300"></i>
+          </button>
+          <div class="faq-content hidden px-5 pb-5 pt-1 text-sm text-slate-600 bg-white">
+            Ekosistem E-Book dan database Voice Note disimpan di server cloud secure kami dengan jaminan aktif dan pemeliharaan server minimum 5 tahun setelah kelulusan, dan dapat di-renew sesuai kesepakatan ikatan alumni.
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FORM KONTAK & FOOTER -->
+  <section id="kontak" class="py-24 relative z-10 bg-slate-900 border-t border-slate-800 text-white">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <h2 class="text-3xl sm:text-4xl font-bold font-serif mb-4">Mari Wujudkan Legacy Angkatan Anda</h2>
+          <p class="text-slate-400 text-sm mb-8 leading-relaxed">
+            Isi detail awal institusi Anda, dan tim konsultan Sekutu akan segera mengatur jadwal audiensi online/offline dengan panitia.
+          </p>
+          
+          <div class="space-y-5">
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center shrink-0 border border-white/20">
+                <i data-lucide="map-pin" class="w-4 h-4 text-white"></i>
+              </div>
+              <div>
+                <h4 class="text-sm font-bold">HQ Office</h4>
+                <p class="text-xs text-slate-400">Jl. Kreatif No. 88, Distrik Digital, Jakarta Selatan, PT Nalusa Utama Bersama</p>
+              </div>
+            </div>
+            
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center shrink-0 border border-white/20">
+                <i data-lucide="phone" class="w-4 h-4 text-white"></i>
+              </div>
+              <div>
+                <h4 class="text-sm font-bold">Direct Line (WhatsApp)</h4>
+                <p class="text-xs text-slate-400">+62 812-3456-7890 (Luthfi Ilham)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white p-6 sm:p-8 rounded-3xl text-slate-900 shadow-xl">
+          <h3 class="text-xl font-bold font-serif mb-6 text-center border-b border-slate-100 pb-4">Jadwalkan Konsultasi</h3>
+          
+          <form id="consultationForm" class="space-y-4">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1.5">Nama Sekolah / Kampus</label>
+              <input type="text" id="formSchoolName" required class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:border-slate-400 focus:ring-0 text-sm transition-colors outline-none" placeholder="Contoh: SMAN 1 Jakarta">
+            </div>
+            
+            <div class="grid grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1.5">Nama PIC</label>
+                <input type="text" id="formContactPerson" required class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:border-slate-400 focus:ring-0 text-sm transition-colors outline-none" placeholder="Nama Anda">
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1.5">No. WhatsApp</label>
+                <input type="tel" id="formWhatsapp" required class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:border-slate-400 focus:ring-0 text-sm transition-colors outline-none" placeholder="0812...">
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1.5">Estimasi Siswa</label>
+                <input type="number" id="formStudentCount" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:border-slate-400 focus:ring-0 text-sm transition-colors outline-none" placeholder="Jml Orang">
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1.5">Minat Paket</label>
+                <select id="formPackageChoice" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:border-slate-400 focus:ring-0 text-sm transition-colors outline-none">
+                  <option>Paket Pewaris (Hardbook)</option>
+                  <option>Paket Perintis (Digital)</option>
+                  <option>Masih Ragu / Konsultasi Dulu</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1.5">Catatan / Ide Konsep</label>
+              <textarea id="formNotes" rows="2" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:border-slate-400 focus:ring-0 text-sm transition-colors outline-none resize-none" placeholder="Ceritakan singkat ide atau masalah di angkatan kalian..."></textarea>
+            </div>
+
+            <button type="submit" class="w-full py-4 rounded-xl btn-primary font-bold text-sm mt-2 shadow-md flex items-center justify-center gap-2">
+              <i data-lucide="send" class="w-4 h-4"></i>
+              <span>Kirim via WhatsApp Official</span>
+            </button>
+            <p class="text-center text-[10px] text-slate-400 mt-2">Data Anda aman dan langsung terhubung ke WA representatif PT.</p>
+          </form>
+        </div>
+      </div>
+      
+      <div class="mt-20 pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <div class="flex items-center gap-2">
+          <div class="w-6 h-6 rounded bg-white text-slate-900 flex items-center justify-center font-bold font-serif">S</div>
+          <span class="font-medium">© 2024 Sekutu Creative Studio. A division of PT Nalusa Utama Bersama.</span>
+        </div>
+        <div class="flex gap-4">
+          <a href="#" class="hover:text-white transition-colors">Instagram</a>
+          <a href="#" class="hover:text-white transition-colors">TikTok</a>
+          <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MOODBOARD MODAL LAYER -->
+  <div id="moodboardModal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 bg-slate-900/40 backdrop-blur-sm transition-opacity">
+    <div class="bg-transparent w-full max-w-lg rounded-2xl shadow-2xl transform transition-all relative">
+      <div id="moodboardModalContent" class="bg-white rounded-2xl w-full flex flex-col shadow-2xl border border-slate-200">
+        <!-- Content injected by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Init Icons -->
+  <script>
+    lucide.createIcons();
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
