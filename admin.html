@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel - Sekutu Creative</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: "Inter", sans-serif; background-color: #f8fafc; }
+    .font-serif { font-family: "Playfair Display", serif; }
+  </style>
+</head>
+<body class="text-slate-900">
+
+  <!-- Login Section -->
+  <div id="loginSection" class="min-h-screen flex items-center justify-center p-4">
+    <div class="bg-white p-8 rounded-2xl shadow-xl w-full max-w-md border border-slate-100">
+      <div class="text-center mb-8">
+        <div class="w-12 h-12 bg-slate-900 text-white rounded-xl flex items-center justify-center mx-auto mb-4">
+          <i data-lucide="lock" class="w-6 h-6"></i>
+        </div>
+        <h1 class="text-2xl font-bold font-serif">Admin Portal</h1>
+        <p class="text-sm text-slate-500 mt-2">Masuk ke Sekutu Creative Studio</p>
+      </div>
+      <form id="loginForm" class="space-y-4">
+        <div>
+          <label class="block text-xs font-semibold text-slate-600 mb-1">Email</label>
+          <input type="email" id="loginEmail" class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg text-sm focus:outline-none focus:border-slate-400 focus:bg-white transition-colors" required>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-600 mb-1">Password</label>
+          <input type="password" id="loginPassword" class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg text-sm focus:outline-none focus:border-slate-400 focus:bg-white transition-colors" required>
+        </div>
+        <button type="submit" id="loginBtn" class="w-full bg-slate-900 text-white py-3 rounded-lg text-sm font-bold hover:bg-slate-800 transition-colors flex items-center justify-center gap-2">
+          <span>Masuk</span>
+        </button>
+        <p id="loginError" class="text-xs text-red-500 text-center hidden"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Dashboard Section -->
+  <div id="dashboardSection" class="hidden min-h-screen bg-slate-50">
+    <!-- Navbar -->
+    <nav class="bg-white border-b border-slate-200 sticky top-0 z-40">
+      <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <div class="w-8 h-8 bg-slate-900 text-white rounded-lg flex items-center justify-center">
+            <span class="font-serif font-bold text-sm">S</span>
+          </div>
+          <span class="font-bold font-serif text-slate-900">Admin Panel</span>
+        </div>
+        <button id="logoutBtn" class="text-xs font-semibold text-slate-500 hover:text-slate-900 flex items-center gap-2">
+          <i data-lucide="log-out" class="w-4 h-4"></i> Keluar
+        </button>
+      </div>
+    </nav>
+
+    <div class="max-w-6xl mx-auto px-4 py-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+      
+      <!-- Left Sidebar: Create Project -->
+      <div class="md:col-span-1">
+        <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 sticky top-24">
+          <h2 class="text-lg font-bold font-serif mb-4 flex items-center gap-2">
+            <i data-lucide="folder-plus" class="w-5 h-5"></i> Buat Proyek Baru
+          </h2>
+          <form id="createProjectForm" class="space-y-4">
+            <div>
+              <label class="block text-xs font-semibold text-slate-600 mb-1">ID Proyek (Tanpa Spasi)</label>
+              <input type="text" id="projId" placeholder="misal: smanda24" class="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-lg text-sm focus:outline-none focus:border-slate-400" required>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-600 mb-1">Nama Sekolah / Proyek</label>
+              <input type="text" id="projName" placeholder="SMA Negeri 2 Karawang" class="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-lg text-sm focus:outline-none focus:border-slate-400" required>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-600 mb-1">Password Akses Siswa</label>
+              <input type="text" id="projPassword" placeholder="Rahasia123" class="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-lg text-sm focus:outline-none focus:border-slate-400" required>
+            </div>
+            <hr class="border-slate-100">
+            <div>
+              <label class="block text-xs font-semibold text-slate-600 mb-1">Upload Gambar Halaman (Pilih banyak sekaligus)</label>
+              <input type="file" id="projImages" accept="image/*" multiple class="w-full text-xs text-slate-500 file:mr-3 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-xs file:font-bold file:bg-slate-100 file:text-slate-700 hover:file:bg-slate-200 cursor-pointer" required>
+              <p class="text-[10px] text-slate-400 mt-1">Pastikan nama file berurutan (misal: 01-cover.jpg, 02-isi.jpg)</p>
+            </div>
+            <button type="submit" id="createBtn" class="w-full bg-slate-900 text-white py-2.5 rounded-lg text-sm font-bold hover:bg-slate-800 transition-colors flex items-center justify-center gap-2 mt-2">
+              <i data-lucide="upload-cloud" class="w-4 h-4"></i> <span>Buat & Upload</span>
+            </button>
+            <p id="uploadStatus" class="text-xs text-center text-slate-500 hidden mt-2"></p>
+          </form>
+        </div>
+      </div>
+
+      <!-- Right Area: Project List -->
+      <div class="md:col-span-2">
+        <h2 class="text-xl font-bold font-serif mb-4 flex items-center gap-2">
+          <i data-lucide="book" class="w-5 h-5"></i> Daftar Proyek
+        </h2>
+        <div id="projectList" class="grid grid-cols-1 gap-4">
+          <!-- Projects will be listed here -->
+          <div class="text-center p-8 bg-white rounded-2xl border border-slate-200 border-dashed text-slate-400 text-sm">
+            Memuat data proyek...
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Firebase SDKs -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-storage.js"></script>
+  
+  <script src="firebase-config.js"></script>
+  <script src="admin.js"></script>
+  <script>lucide.createIcons();</script>
+</body>
+</html>
